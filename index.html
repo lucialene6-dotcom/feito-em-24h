@@ -493,9 +493,10 @@
 
           <div class="copy-box" id="copy-box">
             <h4>Resumo do pedido pronto</h4>
-            <p id="copy-box-note">Pague o valor exato via Pix na caixa acima e copie este resumo para enviar, junto com o comprovante, pelo canal de atendimento onde você recebeu esta página. A produção só começa após a confirmação do recebimento e com o briefing completo.</p>
+            <p id="copy-box-note">Copie este resumo e envie pelo WhatsApp do Grupo Nexus para conferência antes do pagamento. A produção só começa após a confirmação do recebimento e com o briefing completo.</p>
             <pre id="order-summary-text"></pre>
             <button type="button" class="btn btn-green btn-big" id="copy-order">Copiar resumo do pedido</button>
+            <a class="btn btn-ghost btn-big" href="https://wa.me/5531971801676?text=Ol%C3%A1%21%20Quero%20montar%20um%20pedido%20do%20Feito%20em%2024h." target="_blank" rel="noopener">Enviar pelo WhatsApp</a>
             <p class="copy-feedback" id="copy-feedback" aria-live="polite"></p>
           </div>
 
@@ -793,7 +794,15 @@
      notIncluded:["Disparo em massa ou spam","Compra de listas pessoais","Garantia de venda fechada","Abordagem a perfil pessoal como comercial"],
      briefHint:"Para prospecção: conte sua oferta, cidade, tipo de negócio alvo e ticket médio.",
      grad:"linear-gradient(140deg,#312e81,#6366f1)", icon:"page",
-     poster:{kicker:"Prospecção de leads", title:"Converse<br>com quem compra", sub:"Abordagem individual, sem spam", price:"Prospectar"}}
+     poster:{kicker:"Prospecção de leads", title:"Converse<br>com quem compra", sub:"Abordagem individual, sem spam", price:"Prospectar"}},
+    {id:"recupera-caixa", cat:"Vendas", name:"Recupera Caixa 24h", price:199, prazo:"Esboço em 24h",
+     desc:"Reativação e cobrança gentil no WhatsApp para cliente antigo, orçamento parado e vencido, sem constranger.",
+     receives:["Mapa da base em 3 grupos","Planilha de controle","9 mensagens prontas de WhatsApp","Arte de retorno e roteiro de objeções","Checklist de 7 dias e pedido de avaliação no Google"],
+     send:["Lista de clientes ou orçamentos parados","Valores e prazos pendentes","Oferta de retorno, se tiver","Tom que combina com seu negócio"],
+     notIncluded:["Disparo em massa ou spam","Garantia de venda ou recebimento","Cobrança abusiva ou constrangimento","Gestão mensal da carteira"],
+     briefHint:"Para o Recupera Caixa: conte quantos clientes sumiram, orçamentos parados e vencidos você tem.",
+     grad:"linear-gradient(140deg,#713f12,#f59e0b)", icon:"whats",
+     poster:{kicker:"Recupera Caixa 24h", title:"Chame quem<br>já comprou", sub:"Reativação gentil no WhatsApp", price:"Recuperar"}}
   ];
 
   var checkSvg = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>';
@@ -1083,12 +1092,12 @@
       $("order-summary-text").textContent = state.summaryText;
       $("copy-box-note").textContent =
         state.stage === "aguardando"
-          ? "Pague o valor exato via Pix na caixa acima e copie este resumo para enviar, junto com o comprovante, pelo canal de atendimento onde você recebeu esta página. A produção só começa após a confirmação do recebimento e com o briefing completo."
+          ? "Copie este resumo e envie pelo WhatsApp do Grupo Nexus para conferência antes do pagamento. A produção só começa após a confirmação do recebimento e com o briefing completo."
           : state.stage === "aguardando-restante"
-            ? "Esboço aprovado. Pague o restante via Pix na caixa acima e envie este resumo junto com o comprovante pelo canal de atendimento. O arquivo final só é liberado após a confirmação do recebimento, com o pagamento completo."
+            ? "Esboço aprovado. Envie este resumo pelo WhatsApp do Grupo Nexus e confirme o restante antes da liberação. O arquivo final só é liberado após a confirmação do recebimento, com o pagamento completo."
             : state.stage === "liberado"
               ? "Pedido aprovado e pago por completo. Este resumo fica aqui para conferência."
-              : "Resumo do pedido já gerado. Copie para reenviar pelo canal de atendimento se precisar.";
+              : "Resumo do pedido já gerado. Copie para reenviar pelo WhatsApp do Grupo Nexus se precisar.";
     } else {
       copyBox.classList.remove("show");
     }
