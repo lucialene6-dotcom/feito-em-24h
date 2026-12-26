@@ -377,10 +377,23 @@
   <section id="vitrine">
     <div class="sec-head">
       <h2>Catálogo de lançamento</h2>
-      <p>Seis serviços productizados, com escopo fechado: você sabe exatamente o que envia, o que recebe e o que não está incluído — antes de pagar qualquer coisa. Abra “Escopo completo” em cada serviço para conferir.</p>
+      <p>Nove serviços productizados, com escopo fechado: você sabe exatamente o que envia, o que recebe e o que não está incluído — antes de pagar qualquer coisa. Abra “Escopo completo” em cada serviço para conferir.</p>
     </div>
     <div class="filters" id="filters" role="group" aria-label="Filtrar serviços por categoria"></div>
     <div class="grid" id="service-grid"></div>
+  </section>
+
+
+  <section id="videos">
+    <div class="sec-head">
+      <h2>Vídeos curtos de demonstração</h2>
+      <p>Veja o formato dos serviços mais pedidos. São demonstrações do estilo de entrega, sem cliente ou resultado inventado.</p>
+    </div>
+    <div class="grid">
+      <article class="card"><video controls muted loop playsinline preload="metadata" style="width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:16px;background:#111" src="videos/arte-promocao-24h.mp4"></video><h3>Arte de promoção em 24h</h3><p><strong>R$ 49</strong> ou R$ 24,50 de sinal.</p></article>
+      <article class="card"><video controls muted loop playsinline preload="metadata" style="width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:16px;background:#111" src="videos/video-curto-produto.mp4"></video><h3>Vídeo curto editado de produto</h3><p><strong>R$ 99</strong> ou R$ 49,50 de sinal.</p></article>
+      <article class="card"><video controls muted loop playsinline preload="metadata" style="width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:16px;background:#111" src="videos/cardapio-digital.mp4"></video><h3>Cardápio digital</h3><p><strong>R$ 149</strong> ou R$ 74,50 de sinal.</p></article>
+    </div>
   </section>
 
   <section id="pedido">
@@ -756,7 +769,31 @@
      notIncluded:["Loja virtual com checkout e pagamento","Sistema complexo de agenda com login","Custos de domínio e hospedagem","Manutenção mensal da página"],
      briefHint:"Para a página: liste os serviços com preços e diga se o botão é para agendar, pedir orçamento ou comprar.",
      grad:"linear-gradient(140deg,#123a52,#1b6a8a)", icon:"page",
-     poster:{kicker:"Agendamento online", title:"Agende<br>seu horário", sub:"Serviços, preços e botão direto no WhatsApp", price:"Agendar"}}
+     poster:{kicker:"Agendamento online", title:"Agende<br>seu horário", sub:"Serviços, preços e botão direto no WhatsApp", price:"Agendar"}},
+    {id:"automacao", cat:"Atendimento", name:"Automação de atendimento no WhatsApp", price:299, prazo:"Esboço em 24h",
+     desc:"Atendimento organizado no WhatsApp com respostas rápidas, roteiro de qualificação e encaminhamento para fechamento.",
+     receives:["Fluxo de atendimento desenhado","Respostas rápidas e qualificação","Encaminhamento para fechamento","1 ajuste incluído"],
+     send:["Serviços ou produtos e preços","Perguntas frequentes dos clientes","Horários e formas de pagamento","WhatsApp comercial atual"],
+     notIncluded:["Disparo em massa ou spam","Compra de listas de contatos","Custos de ferramentas de terceiros","Atendimento humano contínuo"],
+     briefHint:"Para a automação: conte o que você vende, como o cliente chega e onde o atendimento trava hoje.",
+     grad:"linear-gradient(140deg,#064e3b,#10b981)", icon:"whats",
+     poster:{kicker:"Automação no WhatsApp", title:"Atenda<br>sem travar", sub:"Respostas rápidas e qualificação", price:"Automatizar"}},
+    {id:"marketing", cat:"Marketing", name:"Marketing digital para negócio local", price:199, prazo:"Esboço em 24h",
+     desc:"Oferta, arte, legenda e chamada de venda para divulgar seu negócio no Instagram e no WhatsApp.",
+     receives:["Oferta comercial estruturada","Arte de divulgação","Legenda com chamada de venda","1 ajuste incluído"],
+     send:["Produto ou serviço principal","Preço e condições da oferta","Fotos e logo que tiver","Cidade ou bairro atendido"],
+     notIncluded:["Gestão mensal de redes sociais","Verba de anúncios","Produção de fotos ou vídeos no local","Promessa de resultado garantido"],
+     briefHint:"Para o marketing: conte o que quer vender, para quem, em qual cidade e qual é a oferta.",
+     grad:"linear-gradient(140deg,#831843,#ec4899)", icon:"arte",
+     poster:{kicker:"Marketing digital", title:"Divulgue<br>para vender", sub:"Oferta, arte e legenda prontas", price:"Divulgar"}},
+    {id:"leads", cat:"Marketing", name:"Prospecção de leads", price:249, prazo:"Esboço em 24h",
+     desc:"Lista e abordagem individual de negócios com perfil comercial para gerar conversas de venda, sem disparo em massa.",
+     receives:["Critérios de prospecção definidos","Lista qualificada de negócios","Mensagem individual de abordagem","Controle de respostas e próximos passos"],
+     send:["O que você vende e ticket médio","Cidade e tipo de negócio alvo","Perfil comercial que atende","Oferta inicial para abordar"],
+     notIncluded:["Disparo em massa ou spam","Compra de listas pessoais","Garantia de venda fechada","Abordagem a perfil pessoal como comercial"],
+     briefHint:"Para prospecção: conte sua oferta, cidade, tipo de negócio alvo e ticket médio.",
+     grad:"linear-gradient(140deg,#312e81,#6366f1)", icon:"page",
+     poster:{kicker:"Prospecção de leads", title:"Converse<br>com quem compra", sub:"Abordagem individual, sem spam", price:"Prospectar"}}
   ];
 
   var checkSvg = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>';
